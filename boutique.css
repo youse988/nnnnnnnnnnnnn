@@ -1,0 +1,135 @@
+/* ===== Boutique Styles ===== */
+@import url('style.css'); /* Ensuring variables and base styles are available */
+
+.boutique-hero {
+    padding: 10rem 0 6rem;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: var(--gray-600);
+    margin-bottom: 4rem;
+    font-weight: 500;
+}
+
+/* Redefining market grid to ensure it works on standalone page */
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 30px 60px rgba(13, 59, 102, 0.2);
+  border-color: var(--madrid-gold);
+}
+
+.product-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: var(--madrid-gold);
+  color: var(--madrid-blue);
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  z-index: 5;
+  box-shadow: 0 4px 15px rgba(201, 162, 39, 0.5);
+}
+
+.product-img-wrapper {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.15);
+}
+
+.product-info {
+  padding: 2rem;
+}
+
+.product-name {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  color: var(--madrid-blue);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.product-desc {
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  min-height: 2.8rem;
+}
+
+.product-price {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--madrid-blue);
+  margin-bottom: 1.5rem;
+  display: block;
+  font-family: var(--font-title);
+}
+
+.btn-add-cart {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 14px;
+  background: var(--gradient-gold);
+  color: var(--madrid-blue);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(201, 162, 39, 0.3);
+}
+
+.btn-add-cart:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(201, 162, 39, 0.5);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .boutique-hero {
+      padding: 8rem 0 4rem;
+  }
+  .market-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+  }
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique Officielle | Penea Madridista</title>
+  <meta name="description" content="Découvrez la boutique officielle du groupe madridiste. Maillots, écharpes et accessoires officiels.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="boutique.css">
+</head>
+<body>
+  <!-- Header (Same as index) -->
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-text">Hala Madrid</span>
+        <span class="logo-sub">Algeria</span>
+      </a>
+      <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true" hidden>
+      <label for="nav-check" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="index.html#accueil">Accueil</a></li>
+        <li><a href="index.html#club">Le Club</a></li>
+        <li><a href="index.html#histoire">Histoire</a></li>
+        <li><a href="boutique.html" class="active">Boutique</a></li>
+        <li><a href="index.html#billetterie">Billets</a></li>
+        <li><a href="index.html#peña">La Peña</a></li>
+        <li><a href="index.html#actus">Actus</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="index.html#plan-stade">Plan stade</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="stadium">
+    <div class="stadium-pitch">
+      <section class="boutique-hero">
+        <div class="container">
+          <h1 class="section-title" data-reveal="bottom">Boutique Officielle</h1>
+          <p class="section-subtitle" data-reveal="bottom">Portez haut les couleurs du groupe</p>
+          
+          <div class="market-grid">
+            <!-- Maillot -->
+            <div class="product-card" data-reveal="bottom">
+              <div class="product-badge">Nouveau</div>
+              <div class="product-img-wrapper">
+                <img src="maillot-2024.jpg" alt="Maillot Domicile 2024/25" class="product-img">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Maillot Domicile 24/25</h3>
+                <p class="product-desc">Le maillot officiel authentique porté par les joueurs au Bernabéu.</p>
+                <div class="product-price">95,00 €</div>
+                <button class="btn btn-gold btn-add-cart" data-id="1">Ajouter au panier</button>
+              </div>
+            </div>
+            
+            <!-- Écharpe -->
+            <div class="product-card" data-reveal="bottom">
+              <div class="product-img-wrapper">
+                <img src="echarpe-penea.jpg" alt="Écharpe Officielle Penea" class="product-img">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Écharpe Officielle Penea</h3>
+                <p class="product-desc">Supportez le groupe avec style et chaleur dans les tribunes.</p>
+                <div class="product-price">15,00 €</div>
+                <button class="btn btn-gold btn-add-cart" data-id="2">Ajouter au panier</button>
+              </div>
+            </div>
+            
+            <!-- Ballon -->
+            <div class="product-card" data-reveal="bottom">
+              <div class="product-img-wrapper">
+                <img src="ballon-pro.jpg" alt="Ballon de Match Pro" class="product-img">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Ballon Match Day Pro</h3>
+                <p class="product-desc">Ballon haute performance certifié FIFA pour les pros.</p>
+                <div class="product-price">45,00 €</div>
+                <button class="btn btn-gold btn-add-cart" data-id="3">Ajouter au panier</button>
+              </div>
+            </div>
+            
+            <!-- Casquette -->
+            <div class="product-card" data-reveal="bottom">
+              <div class="product-img-wrapper">
+                <img src="casquette-madrid.jpg" alt="Casquette Madridista" class="product-img">
+              </div>
+              <div class="product-info">
+                <h3 class="product-name">Casquette Madridista</h3>
+                <p class="product-desc">Édition limitée avec silhouette du Santiago Bernabéu.</p>
+                <div class="product-price">25,00 €</div>
+                <button class="btn btn-gold btn-add-cart" data-id="4">Ajouter au panier</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Hala Madrid Algeria – Supporteurs Real Madrid en Algérie. Site officiel, fait avec passion.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

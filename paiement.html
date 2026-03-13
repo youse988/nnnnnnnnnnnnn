@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paiement Billets | Hala Madrid Algeria</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="payment-page">
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-text">Hala Madrid</span>
+        <span class="logo-sub">Algeria</span>
+      </a>
+      <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true" hidden>
+      <label for="nav-check" class="nav-toggle" aria-label="Ouvrir ou fermer le menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="index.html#billetterie">Retour aux billets</a></li>
+        <li><a href="index.html">Accueil</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="payment-main">
+    <div class="payment-bg"></div>
+    <section class="section section-payment">
+      <div class="container container-sm">
+        <div class="payment-card">
+          <div class="payment-header">
+            <h1 class="payment-title">Finaliser la commande</h1>
+            <p class="payment-subtitle">Vos places pour le Santiago Bernabéu vous attendent.</p>
+          </div>
+          
+          <div class="payment-summary">
+            <div class="summary-match">
+              <span class="summary-comp">La Liga</span>
+              <h2 class="summary-teams">Real Madrid <span class="summary-vs">VS</span> Athletic Club</h2>
+              <p class="summary-date">Dimanche 24 Mars · 21:00</p>
+            </div>
+            
+            <div class="summary-details">
+              <div class="summary-row">
+                <span>Catégorie 1 (Lateral)</span>
+                <span>150 €</span>
+              </div>
+              <div class="summary-row">
+                <span>Quantité</span>
+                <select id="ticket-qty" class="form-select">
+                  <option value="1">1 billet</option>
+                  <option value="2" selected>2 billets</option>
+                  <option value="3">3 billets</option>
+                  <option value="4">4 billets</option>
+                </select>
+              </div>
+              <div class="summary-row summary-total">
+                <span>Total à payer</span>
+                <span id="total-price">300 €</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="paymentForm" class="payment-form">
+            <h3 class="form-section-title">Informations de contact</h3>
+            <div class="form-group">
+              <label for="fullName">Nom complet</label>
+              <input type="text" id="fullName" required placeholder="Votre nom tel qu'il apparaît sur votre pièce d'identité">
+            </div>
+            <div class="form-group">
+              <label for="emailAddr">Adresse Email</label>
+              <input type="email" id="emailAddr" required placeholder="Pour recevoir vos e-billets">
+            </div>
+
+            <h3 class="form-section-title">Paiement sécurisé</h3>
+            <div class="card-element-container">
+              <div class="form-group">
+                <label for="cardNumber">Numéro de carte</label>
+                <div class="input-with-icon">
+                  <span class="card-icon">💳</span>
+                  <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                </div>
+              </div>
+              <div class="card-details-row">
+                <div class="form-group flex-1">
+                  <label for="cardExpiry">Expiration</label>
+                  <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5" required>
+                </div>
+                <div class="form-group flex-1">
+                  <label for="cardCvc">CVC</label>
+                  <input type="text" id="cardCvc" placeholder="123" maxlength="4" required>
+                </div>
+              </div>
+            </div>
+            
+            <div class="payment-actions">
+              <button type="submit" class="btn btn-primary btn-block payment-btn">
+                <span class="btn-text">Payer 300 €</span>
+                <span class="btn-loader" style="display: none;">Chargement...</span>
+              </button>
+              <p class="payment-secure-text">🔒 Paiement 100% chiffré et sécurisé</p>
+            </div>
+            
+            <!-- Message de succès caché -->
+            <div id="payment-success" class="payment-success-msg" style="display: none;">
+              <div class="success-icon">✅</div>
+              <h3>Paiement Confirmé !</h3>
+              <p>Hala Madrid ! Vos billets ont été envoyés à votre adresse email.</p>
+              <a href="index.html" class="btn btn-secondary mt-3">Retour à l'accueil</a>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Hala Madrid Algeria – Supporteurs Real Madrid en Algérie.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
